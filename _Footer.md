@@ -1,3 +1,4 @@
 You only live once.
 
-[lifeRestartRainbow](https://github.com/fu2e/lifeRestartRainbow)
+code: [lifeRestartRainbow](https://github.com/fu2e/lifeRestartRainbow)
+wiki: [wiki](https://github.com/fu2e/lifeRestartRainbow/wiki)
